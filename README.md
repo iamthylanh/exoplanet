@@ -20,8 +20,8 @@ Do dữ liệu đường cong ánh sáng (Light Curves) có dung lượng lớn,
 ## 3. Công nghệ sử dụng
 
 - Python
-- Apache Hadoop
-- Apache Spark (PySpark)
+- Apache Hadoop (hadoop-3.3.6) 
+- Apache Spark (PySpark) (spark-3.5.9-bin-hadoop3)
 - HDFS
 - Machine Learning
 - Streamlit
@@ -50,8 +50,8 @@ Due to the large size of the light curve datasets, the data is stored on Google 
 ## 3. Technologies
 
 - Python
-- Apache Hadoop
-- Apache Spark (PySpark)
+- Apache Hadoop (hadoop-3.3.6) 
+- Apache Spark (PySpark) (spark-3.5.9-bin-hadoop3)
 - HDFS
 - Machine Learning
 - Streamlit
