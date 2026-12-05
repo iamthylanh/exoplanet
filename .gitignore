@@ -1,0 +1,26 @@
+﻿# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Documents
+*.docx
+*.doc
+*.pdf
+*.ppt
+*.pptx
+
+# Dataset
+lightcurves/
+*.parquet
+
+# Logs and cache
+*.log
+.ipynb_checkpoints/
+.cache/

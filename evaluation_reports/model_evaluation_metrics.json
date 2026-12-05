@@ -1,0 +1,477 @@
+{
+  "meta": {
+    "primary_model": "Gradient-Boosted Trees (OVR)",
+    "n_total_raw": 4210,
+    "n_total_clean": 4210,
+    "n_train": 3366,
+    "n_test": 844,
+    "class_distribution": {
+      "CANDIDATE": 1297,
+      "FALSE POSITIVE": 1551,
+      "CONFIRMED": 1362
+    },
+    "class_weights": {
+      "CANDIDATE": 1.0851063829787233,
+      "FALSE POSITIVE": 0.9012048192771084,
+      "CONFIRMED": 1.032198712051518
+    },
+    "features": [
+      "koi_period",
+      "koi_duration",
+      "koi_depth",
+      "koi_prad",
+      "koi_teq",
+      "koi_insol",
+      "koi_steff",
+      "koi_slogg",
+      "koi_srad",
+      "flux_mean",
+      "flux_std",
+      "flux_range",
+      "flux_err_mean",
+      "snr",
+      "num_points",
+      "radius_ratio",
+      "log_depth_ratio",
+      "log_star_density",
+      "log_dur_ratio",
+      "rel_flux_std",
+      "rel_flux_range",
+      "rel_flux_err",
+      "depth_to_scatter"
+    ],
+    "feature_set": "v4",
+    "enriched_path": "hdfs://localhost:9000/exoplanet/processed/features_enriched",
+    "seed": 42,
+    "split": "stratified sampleBy 80%/20%",
+    "label_order": [
+      "CANDIDATE",
+      "CONFIRMED",
+      "FALSE POSITIVE"
+    ],
+    "total_pipeline_seconds": 1845.8
+  },
+  "models": [
+    {
+      "model_name": "Gradient-Boosted Trees (OVR)",
+      "n_test": 844,
+      "accuracy": 0.7559241706161137,
+      "accuracy_ci95": 0.028979197250781238,
+      "weighted_f1": 0.7576745881545773,
+      "weighted_precision": 0.7678931868165907,
+      "weighted_recall": 0.7559241706161137,
+      "labels": [
+        "CANDIDATE",
+        "CONFIRMED",
+        "FALSE POSITIVE"
+      ],
+      "confusion_matrix": [
+        [
+          196.0,
+          39.0,
+          28.0
+        ],
+        [
+          39.0,
+          228.0,
+          8.0
+        ],
+        [
+          71.0,
+          21.0,
+          214.0
+        ]
+      ],
+      "per_class": {
+        "CANDIDATE": {
+          "precision": 0.6405228758169934,
+          "recall": 0.7452471482889734,
+          "f1": 0.6889279437609841,
+          "support": 263
+        },
+        "CONFIRMED": {
+          "precision": 0.7916666666666666,
+          "recall": 0.8290909090909091,
+          "f1": 0.8099467140319716,
+          "support": 275
+        },
+        "FALSE POSITIVE": {
+          "precision": 0.856,
+          "recall": 0.6993464052287581,
+          "f1": 0.7697841726618704,
+          "support": 306
+        }
+      },
+      "train_seconds": 1153.7547445297241,
+      "best_params": {
+        "maxIter": 60,
+        "maxDepth": 3,
+        "stepSize": 0.1,
+        "subsamplingRate": 0.8
+      },
+      "cv_f1": 0.7182668639891152
+    },
+    {
+      "model_name": "Random Forest (Tuned 5-Fold CV)",
+      "n_test": 844,
+      "accuracy": 0.7559241706161137,
+      "accuracy_ci95": 0.028979197250781238,
+      "weighted_f1": 0.7575904885306266,
+      "weighted_precision": 0.7626069689241854,
+      "weighted_recall": 0.7559241706161137,
+      "labels": [
+        "CANDIDATE",
+        "CONFIRMED",
+        "FALSE POSITIVE"
+      ],
+      "confusion_matrix": [
+        [
+          190.0,
+          31.0,
+          42.0
+        ],
+        [
+          43.0,
+          225.0,
+          7.0
+        ],
+        [
+          62.0,
+          21.0,
+          223.0
+        ]
+      ],
+      "per_class": {
+        "CANDIDATE": {
+          "precision": 0.6440677966101694,
+          "recall": 0.7224334600760456,
+          "f1": 0.6810035842293907,
+          "support": 263
+        },
+        "CONFIRMED": {
+          "precision": 0.8122743682310469,
+          "recall": 0.8181818181818182,
+          "f1": 0.8152173913043478,
+          "support": 275
+        },
+        "FALSE POSITIVE": {
+          "precision": 0.8198529411764706,
+          "recall": 0.7287581699346405,
+          "f1": 0.7716262975778546,
+          "support": 306
+        }
+      },
+      "train_seconds": 576.5968527793884,
+      "best_params": {
+        "numTrees": 150,
+        "maxDepth": 18
+      },
+      "cv_f1": 0.7316228514100434
+    },
+    {
+      "model_name": "Decision Tree (Tuned 3-Fold CV)",
+      "n_test": 844,
+      "accuracy": 0.6623222748815166,
+      "accuracy_ci95": 0.031905880581288376,
+      "weighted_f1": 0.6656593397200049,
+      "weighted_precision": 0.6736916964238292,
+      "weighted_recall": 0.6623222748815165,
+      "labels": [
+        "CANDIDATE",
+        "CONFIRMED",
+        "FALSE POSITIVE"
+      ],
+      "confusion_matrix": [
+        [
+          157.0,
+          55.0,
+          51.0
+        ],
+        [
+          66.0,
+          200.0,
+          9.0
+        ],
+        [
+          77.0,
+          27.0,
+          202.0
+        ]
+      ],
+      "per_class": {
+        "CANDIDATE": {
+          "precision": 0.5233333333333333,
+          "recall": 0.596958174904943,
+          "f1": 0.5577264653641208,
+          "support": 263
+        },
+        "CONFIRMED": {
+          "precision": 0.7092198581560284,
+          "recall": 0.7272727272727273,
+          "f1": 0.7181328545780971,
+          "support": 275
+        },
+        "FALSE POSITIVE": {
+          "precision": 0.7709923664122137,
+          "recall": 0.6601307189542484,
+          "f1": 0.7112676056338028,
+          "support": 306
+        }
+      },
+      "train_seconds": 12.186718225479126,
+      "best_params": {
+        "maxDepth": 8,
+        "impurity": "gini"
+      },
+      "cv_f1": 0.6556820692142452
+    },
+    {
+      "model_name": "Multinomial Logistic Regression",
+      "n_test": 844,
+      "accuracy": 0.6552132701421801,
+      "accuracy_ci95": 0.03206649272708436,
+      "weighted_f1": 0.651952298425252,
+      "weighted_precision": 0.6688369272189856,
+      "weighted_recall": 0.6552132701421801,
+      "labels": [
+        "CANDIDATE",
+        "CONFIRMED",
+        "FALSE POSITIVE"
+      ],
+      "confusion_matrix": [
+        [
+          123.0,
+          106.0,
+          34.0
+        ],
+        [
+          39.0,
+          228.0,
+          8.0
+        ],
+        [
+          62.0,
+          42.0,
+          202.0
+        ]
+      ],
+      "per_class": {
+        "CANDIDATE": {
+          "precision": 0.5491071428571429,
+          "recall": 0.467680608365019,
+          "f1": 0.5051334702258726,
+          "support": 263
+        },
+        "CONFIRMED": {
+          "precision": 0.6063829787234043,
+          "recall": 0.8290909090909091,
+          "f1": 0.7004608294930876,
+          "support": 275
+        },
+        "FALSE POSITIVE": {
+          "precision": 0.8278688524590164,
+          "recall": 0.6601307189542484,
+          "f1": 0.7345454545454546,
+          "support": 306
+        }
+      },
+      "train_seconds": 39.880178689956665,
+      "best_params": {
+        "regParam": 0.001,
+        "maxIter": 100,
+        "elasticNetParam": 0.0
+      },
+      "cv_f1": 0.633601921706814
+    }
+  ],
+  "feature_importance": {
+    "gbt_ovr": [
+      {
+        "feature": "log_dur_ratio",
+        "importance": 0.13682393758739836
+      },
+      {
+        "feature": "koi_period",
+        "importance": 0.12556572313211725
+      },
+      {
+        "feature": "koi_prad",
+        "importance": 0.11783524476617828
+      },
+      {
+        "feature": "radius_ratio",
+        "importance": 0.08572129678079085
+      },
+      {
+        "feature": "koi_depth",
+        "importance": 0.058250921949941366
+      },
+      {
+        "feature": "koi_teq",
+        "importance": 0.05193329367329353
+      },
+      {
+        "feature": "log_depth_ratio",
+        "importance": 0.04997199520865954
+      },
+      {
+        "feature": "koi_duration",
+        "importance": 0.047311079295399974
+      },
+      {
+        "feature": "koi_steff",
+        "importance": 0.04464766047663768
+      },
+      {
+        "feature": "flux_mean",
+        "importance": 0.044386154890464886
+      },
+      {
+        "feature": "depth_to_scatter",
+        "importance": 0.03358157063377779
+      },
+      {
+        "feature": "koi_insol",
+        "importance": 0.02895840874779251
+      },
+      {
+        "feature": "rel_flux_range",
+        "importance": 0.025508590310132535
+      },
+      {
+        "feature": "rel_flux_err",
+        "importance": 0.025072609969008862
+      },
+      {
+        "feature": "num_points",
+        "importance": 0.02011595727071324
+      },
+      {
+        "feature": "snr",
+        "importance": 0.019041886451536254
+      },
+      {
+        "feature": "flux_err_mean",
+        "importance": 0.018312754378413308
+      },
+      {
+        "feature": "flux_range",
+        "importance": 0.015865154665344237
+      },
+      {
+        "feature": "koi_srad",
+        "importance": 0.012620702879174207
+      },
+      {
+        "feature": "rel_flux_std",
+        "importance": 0.012006656094327375
+      },
+      {
+        "feature": "koi_slogg",
+        "importance": 0.01164170361294438
+      },
+      {
+        "feature": "log_star_density",
+        "importance": 0.007961809397168652
+      },
+      {
+        "feature": "flux_std",
+        "importance": 0.006864887828784966
+      }
+    ],
+    "random_forest": [
+      {
+        "feature": "radius_ratio",
+        "importance": 0.08867726478147946
+      },
+      {
+        "feature": "log_dur_ratio",
+        "importance": 0.08860329790353351
+      },
+      {
+        "feature": "koi_period",
+        "importance": 0.08127544549124378
+      },
+      {
+        "feature": "koi_prad",
+        "importance": 0.07540450800204462
+      },
+      {
+        "feature": "log_depth_ratio",
+        "importance": 0.0609903691386244
+      },
+      {
+        "feature": "koi_depth",
+        "importance": 0.06016364655352796
+      },
+      {
+        "feature": "koi_insol",
+        "importance": 0.05718930504261757
+      },
+      {
+        "feature": "depth_to_scatter",
+        "importance": 0.04833824625219629
+      },
+      {
+        "feature": "koi_teq",
+        "importance": 0.04344415517329845
+      },
+      {
+        "feature": "koi_duration",
+        "importance": 0.04280406555822074
+      },
+      {
+        "feature": "koi_steff",
+        "importance": 0.03458522883331488
+      },
+      {
+        "feature": "num_points",
+        "importance": 0.0305055604158977
+      },
+      {
+        "feature": "rel_flux_err",
+        "importance": 0.028918900687217725
+      },
+      {
+        "feature": "rel_flux_range",
+        "importance": 0.028839235088771713
+      },
+      {
+        "feature": "flux_mean",
+        "importance": 0.02875160287172033
+      },
+      {
+        "feature": "snr",
+        "importance": 0.026540067674982504
+      },
+      {
+        "feature": "log_star_density",
+        "importance": 0.025884485840377364
+      },
+      {
+        "feature": "koi_slogg",
+        "importance": 0.02554489716557176
+      },
+      {
+        "feature": "flux_err_mean",
+        "importance": 0.025335326045933772
+      },
+      {
+        "feature": "flux_range",
+        "importance": 0.025106883124049694
+      },
+      {
+        "feature": "koi_srad",
+        "importance": 0.02490696448682008
+      },
+      {
+        "feature": "rel_flux_std",
+        "importance": 0.02442027771432815
+      },
+      {
+        "feature": "flux_std",
+        "importance": 0.023770266154227514
+      }
+    ]
+  }
+}
