@@ -36,7 +36,7 @@ lớn, dữ liệu được lưu trữ trên Google Drive thay vì GitHub.
 
 
 
-\[📥 Tải bộ dữ liệu tại đây](https://drive.google.com/drive/folders/1tGmeaxubsDIZjq\_Dz9\_PudwkVsgU3YtT?usp=drive\_link)
+\[📥 Tải bộ dữ liệu tại đây](https://drive.google.com/drive/folders/1tGmeaxubsDIZjq\_Dz9\_PudwkVsgU3YtT)
 
 
 
@@ -114,7 +114,7 @@ the data is stored on Google Drive instead of GitHub.
 
 
 
-\[📥 Download Dataset Here](https://drive.google.com/drive/folders/1tGmeaxubsDIZjq\_Dz9\_PudwkVsgU3YtT?usp=drive\_link)
+\[📥 Download Dataset Here](https://drive.google.com/drive/folders/1tGmeaxubsDIZjq\_Dz9\_PudwkVsgU3YtT)
 
 
 
